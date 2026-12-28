@@ -1,0 +1,25 @@
+WEEK 1 BASELINE ASSESSMENT
+
+Challenge: 32
+Domain: AI & Data Intelligence
+
+PYTHON KNOWLEDGE
+Variables: Basic
+Data Types: Basic
+Input and Output: Basic
+Conditional Statements: Beginner
+Loops: Beginner
+
+LOGICAL THINKING
+Number Problems: Basic
+Pattern Problems: Beginner
+Problem Solving: Beginner
+
+DATA LITERACY
+Understanding Data: Basic
+Reading Data: Beginner
+Data Interpretation: Beginner
+
+LEARNING GOAL
+Improve Python programming, logical
+thinking and data handling skills.
